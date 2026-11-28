@@ -80,4 +80,5 @@ $('vt').addEventListener('click',()=>{
 path = Path("/mnt/data/MZ_SECURITY_v3.html")
 path.write_text(html, encoding="utf-8")
 print(f"تم إنشاء الملف: {path.name} — الحجم {path.stat().st_size} بايت")
-
+"""
+Path("index.html").write_text(html, encoding="utf-8")
